@@ -9,11 +9,11 @@ Base = declarative_base()
 #Tabelas
 
 class Usuario(Base):
- __tablename__= "usuarios"
+    __tablename__= "usuarios"
 
-id = Column(Integer, primary_key=True, autoincrement=True)
-email = Column(String(100), unique=True, nullable=False)
-senha = Column(String(100), nullable=False)
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    email = Column(String(100), unique=True, nullable=False)
+    senha = Column(String(100), nullable=False)
 
 #Carregar as variaveis de ambiente
 load_dotenv()
